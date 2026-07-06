@@ -4,7 +4,7 @@ Read-only Discord server views for the OMNIDAT X.25 network.
 
 This repo is the bot-backed OMNIDAT version of the RIOT idea. It exposes approved Discord guild channels through a packet-terminal command surface instead of using personal Discord tokens on shared terminals.
 
-The intended deployment context is a camp-scale packet network for TORC Camp 2028, ToorCamp-adjacent installations, and potentially CCCamp 2027. The goal is to let Discord guilds publish selected read-only channels as callable X.121 services on an old-digital OMNIDAT network.
+The intended deployment context is a camp-scale packet network for ToorCamp 2028 and potentially CCCamp 2027. The goal is to let Discord guilds publish selected read-only channels as callable X.121 services on an old-digital OMNIDAT network.
 
 ## Status
 
