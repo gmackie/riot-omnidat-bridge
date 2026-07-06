@@ -1,0 +1,42 @@
+{
+  "guilds": [
+    {
+      "id": "omnidat-field-office",
+      "name": "OMNIDAT Field Office",
+      "channels": [
+        {
+          "id": "field-office-general",
+          "name": "general",
+          "messages": [
+            {
+              "id": "field-office-general-1",
+              "author": "operator",
+              "timestamp": "2028-06-24T20:00:00.000Z",
+              "content": "Packet Clearing ready for Discord mirror calls.",
+              "contentAvailable": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "night-market",
+      "name": "Night Market",
+      "channels": [
+        {
+          "id": "night-market-announcements",
+          "name": "announcements",
+          "messages": [
+            {
+              "id": "night-market-announcements-1",
+              "author": "vendor desk",
+              "timestamp": "2028-06-24T20:00:00.000Z",
+              "content": "booth packets accepted",
+              "contentAvailable": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "messageLimit": 50,
+  "guilds": [
+    {
+      "id": "DISCORD_GUILD_ID",
+      "name": "Night Market",
+      "channels": [
+        { "id": "DISCORD_CHANNEL_ID" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "@shady/riot-omnidat-bridge",
+  "version": "0.1.0",
+  "description": "Read-only Discord guild views exposed as OMNIDAT X.25/X.121 packet services for hacker-camp networks.",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "backfill": "bun run src/discord-backfill-cli.ts",
+    "cache": "bun run src/cache-cli.ts",
+    "network": "bun run src/network-cli.ts",
+    "serve": "bun run src/network-daemon.ts",
+    "start": "bun run src/cli.ts",
+    "web": "bun run src/web-server.ts",
+    "test": "bun test",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/bun": "^1.2.16",
+    "typescript": "^5.8.3"
+  }
+}
